@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "body": "powerdisplay:block/peripheral_body",
+    "keys": "powerdisplay:block/keyboard_keys",
+    "particle": "powerdisplay:block/peripheral_body"
+  },
+  "elements": [
+    {
+      "name": "keyboard_base",
+      "from": [1, 0, 4],
+      "to": [15, 1.2, 12],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "east":  { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "west":  { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#body" }
+      }
+    },
+    {
+      "name": "keycaps_plate",
+      "from": [1.8, 1.2, 4.8],
+      "to": [14.2, 2.0, 11.2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "south": { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "east":  { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "west":  { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#keys" }
+      }
+    }
+  ]
+}

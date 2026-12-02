@@ -1,0 +1,77 @@
+{
+  "itemGroup.powerdisplay": "Create: Power Display",
+
+  "block.powerdisplay.display": "Web Display",
+  "block.powerdisplay.keyboard": "Keyboard",
+  "block.powerdisplay.mouse": "Mouse",
+  "block.powerdisplay.keyboard_mouse": "Keyboard & Mouse",
+
+  "peripheral.powerdisplay.keyboard": "Keyboard",
+  "peripheral.powerdisplay.mouse": "Mouse",
+  "peripheral.powerdisplay.keyboard_mouse": "Keyboard & Mouse",
+
+  "screen.powerdisplay.display_config.title": "Display Configuration",
+  "screen.powerdisplay.url": "URL",
+  "screen.powerdisplay.url_label": "Web URL:",
+  "screen.powerdisplay.resolution_label": "Resolution (Width × Height px):",
+  "screen.powerdisplay.volume_label": "Audio Volume:",
+  "screen.powerdisplay.muted": "Muted",
+  "screen.powerdisplay.mouse_sensitivity_label": "Mouse Sensitivity:",
+  "screen.powerdisplay.width": "Width",
+  "screen.powerdisplay.height": "Height",
+  "screen.powerdisplay.go": "Go",
+  "screen.powerdisplay.fit_ratio": "Fit Aspect",
+  "screen.powerdisplay.apply": "Apply",
+  "screen.powerdisplay.power_warning": "Needs 100-250V",
+
+  "tooltip.powerdisplay.goggles.header": "Web Display Info:",
+  "tooltip.powerdisplay.goggles.status": "Power:",
+  "tooltip.powerdisplay.goggles.voltage": "Voltage:",
+  "tooltip.powerdisplay.goggles.power": "Draw:",
+  "tooltip.powerdisplay.goggles.screen": "Screen:",
+  "tooltip.powerdisplay.goggles.active_users": "In Use:",
+  "tooltip.powerdisplay.status.powered": "ONLINE",
+  "tooltip.powerdisplay.status.standby": "STANDBY (No player within 1 chunk)",
+  "tooltip.powerdisplay.status.undervoltage": "UNDERVOLTAGE",
+  "tooltip.powerdisplay.status.overvoltage": "OVERVOLTAGE!",
+  "tooltip.powerdisplay.status.off": "NO POWER",
+
+  "tooltip.powerdisplay.bound_pos": "Linked Display: (%s, %s, %s)",
+  "tooltip.powerdisplay.auto_link_hint": "Auto-links to nearby Display, or Shift+Right-Click a Display to bind",
+  "tooltip.powerdisplay.combine_with_mouse": "Right-click placed Keyboard with a Mouse to combine into one block",
+  "tooltip.powerdisplay.combine_with_keyboard": "Right-click placed Mouse with a Keyboard to combine into one block",
+
+  "message.powerdisplay.bound_to_display": "Linked to Display at (%s, %s, %s)",
+  "message.powerdisplay.linked_status": "Connected to Display at (%s, %s, %s)",
+  "message.powerdisplay.no_display_found": "No Display found nearby (within 16 blocks)",
+  "message.powerdisplay.display_no_power": "Linked Display has no Power Grid voltage (100-250V required)",
+  "message.powerdisplay.combined_peripherals": "Combined Keyboard & Mouse into a single block!",
+  "message.powerdisplay.control_started": "Controlling Display via %s — click block again or press ESC to release",
+  "message.powerdisplay.control_ended": "Display control released",
+  "message.powerdisplay.control_handoff": "%s took over control of this Display",
+  "message.powerdisplay.partial_handoff": "%s took over part of this Display (still controlling: %s)",
+
+  "hud.powerdisplay.controlling": "Controlling (%s) — Look & click block again or press ESC to release",
+  "hud.powerdisplay.bare_hand_paused": "Mouse paused (empty hand required) — Click peripheral or press ESC to release",
+  "hud.powerdisplay.click_to_release": "Click to release Display control",
+
+  "powerdisplay.ponder.tag.web_displays": "Power Displays",
+  "powerdisplay.ponder.tag.web_displays.description": "Multiblock web displays powered by realistic Power Grid electricity and desk peripherals",
+
+  "powerdisplay.ponder.display_power_and_multiblock.header": "Powering & Expanding Web Displays",
+  "powerdisplay.ponder.display_power_and_multiblock.text_1": "Displays can be expanded by placing multiple Display blocks side by side.",
+  "powerdisplay.ponder.display_power_and_multiblock.text_2": "Attach a Power Grid Device Connector to the back, top, bottom, or side of any Display tile.",
+  "powerdisplay.ponder.display_power_and_multiblock.text_3": "Supply realistic mains voltage (100V - 250V, rated 220V) through the Device Connector.",
+  "powerdisplay.ponder.display_power_and_multiblock.text_4": "Larger displays draw proportionally more power. Exceeding 250V causes overheating!",
+
+  "powerdisplay.ponder.display_resolution_and_hand.header": "Settings, Volume & Auto-Sleep",
+  "powerdisplay.ponder.display_resolution_and_hand.text_1": "Shift + Right-Click a Display to adjust its pixel resolution, URL, volume, and mouse sensitivity.",
+  "powerdisplay.ponder.display_resolution_and_hand.text_2": "The screen is NOT a touchscreen — use a linked Mouse or Keyboard & Mouse (with an empty hand) to click.",
+  "powerdisplay.ponder.display_resolution_and_hand.text_3": "Audio fades smoothly with distance, and displays automatically sleep when no player is within 1 chunk (16 blocks).",
+
+  "powerdisplay.ponder.display_peripherals.header": "Keyboard, Mouse & Free-Camera Control",
+  "powerdisplay.ponder.display_peripherals.text_1": "Place a Keyboard or Mouse in front of a Display. They auto-link, or Shift+Right-Click a Display to bind.",
+  "powerdisplay.ponder.display_peripherals.text_2": "Right-click a placed Keyboard while holding a Mouse to combine both into a single block!",
+  "powerdisplay.ponder.display_peripherals.text_3": "Right-click the Keyboard & Mouse to start controlling. Your camera stays FREE so moving your view aims the mouse!",
+  "powerdisplay.ponder.display_peripherals.text_4": "Look back down and click the Keyboard & Mouse block again (or press ESC) to release control."
+}

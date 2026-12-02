@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "IGI",
+    "GEG",
+    "ICI"
+  ],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "G": { "item": "minecraft:glass_pane" },
+    "E": { "item": "create:electron_tube" },
+    "C": { "item": "minecraft:copper_ingot" }
+  },
+  "result": {
+    "id": "powerdisplay:display",
+    "count": 2
+  }
+}

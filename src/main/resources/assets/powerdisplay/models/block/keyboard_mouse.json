@@ -1,0 +1,73 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "body": "powerdisplay:block/peripheral_body",
+    "keys": "powerdisplay:block/keyboard_keys",
+    "mouse_top": "powerdisplay:block/mouse_top",
+    "pad": "powerdisplay:block/display_side",
+    "particle": "powerdisplay:block/peripheral_body"
+  },
+  "elements": [
+    {
+      "name": "desk_mat",
+      "from": [0.5, 0, 3],
+      "to": [15.5, 0.3, 13],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 1], "texture": "#pad" },
+        "south": { "uv": [0, 0, 16, 1], "texture": "#pad" },
+        "east":  { "uv": [0, 0, 16, 1], "texture": "#pad" },
+        "west":  { "uv": [0, 0, 16, 1], "texture": "#pad" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#pad" }
+      }
+    },
+    {
+      "name": "combined_keyboard_base",
+      "from": [5.0, 0.3, 4.5],
+      "to": [15.0, 1.4, 11.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "east":  { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "west":  { "uv": [0, 0, 16, 4], "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#body" }
+      }
+    },
+    {
+      "name": "combined_keycaps",
+      "from": [5.6, 1.4, 5.1],
+      "to": [14.4, 2.1, 10.9],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "south": { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "east":  { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "west":  { "uv": [0, 0, 16, 3], "texture": "#keys" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#keys" }
+      }
+    },
+    {
+      "name": "combined_mouse_body",
+      "from": [1.0, 0.3, 5.2],
+      "to": [4.2, 1.7, 10.6],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "east":  { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "west":  { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#mouse_top" }
+      }
+    },
+    {
+      "name": "combined_mouse_wheel",
+      "from": [2.2, 1.6, 8.2],
+      "to": [3.0, 2.1, 9.6],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#body" }
+      }
+    }
+  ]
+}

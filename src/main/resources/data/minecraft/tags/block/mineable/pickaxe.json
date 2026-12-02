@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "powerdisplay:display",
+    "powerdisplay:keyboard",
+    "powerdisplay:mouse",
+    "powerdisplay:keyboard_mouse"
+  ]
+}

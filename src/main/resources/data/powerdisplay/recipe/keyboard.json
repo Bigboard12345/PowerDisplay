@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "BBB",
+    "IRI"
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone_button" },
+    "I": { "item": "create:iron_sheet" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "id": "powerdisplay:keyboard",
+    "count": 1
+  }
+}

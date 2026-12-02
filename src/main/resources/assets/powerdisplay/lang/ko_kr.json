@@ -1,0 +1,77 @@
+{
+  "itemGroup.powerdisplay": "Create: Power Display",
+
+  "block.powerdisplay.display": "웹 디스플레이",
+  "block.powerdisplay.keyboard": "키보드",
+  "block.powerdisplay.mouse": "마우스",
+  "block.powerdisplay.keyboard_mouse": "키보드 & 마우스",
+
+  "peripheral.powerdisplay.keyboard": "키보드",
+  "peripheral.powerdisplay.mouse": "마우스",
+  "peripheral.powerdisplay.keyboard_mouse": "키보드 & 마우스",
+
+  "screen.powerdisplay.display_config.title": "디스플레이 설정",
+  "screen.powerdisplay.url": "URL",
+  "screen.powerdisplay.url_label": "웹 주소 (URL):",
+  "screen.powerdisplay.resolution_label": "해상도 (가로 × 세로 px):",
+  "screen.powerdisplay.volume_label": "모니터 볼륨:",
+  "screen.powerdisplay.muted": "음소거",
+  "screen.powerdisplay.mouse_sensitivity_label": "마우스 커서 감도:",
+  "screen.powerdisplay.width": "가로",
+  "screen.powerdisplay.height": "세로",
+  "screen.powerdisplay.go": "이동",
+  "screen.powerdisplay.fit_ratio": "비율 맞춤",
+  "screen.powerdisplay.apply": "적용",
+  "screen.powerdisplay.power_warning": "100~250V 필요",
+
+  "tooltip.powerdisplay.goggles.header": "웹 디스플레이 정보:",
+  "tooltip.powerdisplay.goggles.status": "전원:",
+  "tooltip.powerdisplay.goggles.voltage": "전압:",
+  "tooltip.powerdisplay.goggles.power": "소비 전력:",
+  "tooltip.powerdisplay.goggles.screen": "화면:",
+  "tooltip.powerdisplay.goggles.active_users": "조종 중:",
+  "tooltip.powerdisplay.status.powered": "정상 작동",
+  "tooltip.powerdisplay.status.standby": "절전 대기 (1청크 이내 플레이어 없음)",
+  "tooltip.powerdisplay.status.undervoltage": "저전압",
+  "tooltip.powerdisplay.status.overvoltage": "과전압 위험!",
+  "tooltip.powerdisplay.status.off": "전원 없음",
+
+  "tooltip.powerdisplay.bound_pos": "연결된 디스플레이: (%s, %s, %s)",
+  "tooltip.powerdisplay.auto_link_hint": "주변 디스플레이에 자동 연결 (Shift+우클릭으로 직접 지정 가능)",
+  "tooltip.powerdisplay.combine_with_mouse": "설치된 키보드에 마우스를 들고 우클릭하면 한 블록에 동시 배치됩니다",
+  "tooltip.powerdisplay.combine_with_keyboard": "설치된 마우스에 키보드를 들고 우클릭하면 한 블록에 동시 배치됩니다",
+
+  "message.powerdisplay.bound_to_display": "디스플레이(%s, %s, %s)에 연결되었습니다",
+  "message.powerdisplay.linked_status": "연결된 디스플레이: (%s, %s, %s)",
+  "message.powerdisplay.no_display_found": "주변 16블록 이내에 디스플레이가 없습니다",
+  "message.powerdisplay.display_no_power": "디스플레이에 Power Grid 전력이 공급되지 않았습니다 (100~250V 필요)",
+  "message.powerdisplay.combined_peripherals": "키보드와 마우스가 한 블록에 동시 배치되었습니다!",
+  "message.powerdisplay.control_started": "%s 조종 시작 — 시점을 움직여 조종하고, 블록을 다시 클릭하거나 ESC로 해제하세요",
+  "message.powerdisplay.control_ended": "디스플레이 조종이 해제되었습니다",
+  "message.powerdisplay.control_handoff": "%s님이 이 디스플레이의 제어권을 가져갔습니다",
+  "message.powerdisplay.partial_handoff": "%s님이 일부 입력을 가져갔습니다 (현재 조종 중: %s)",
+
+  "hud.powerdisplay.controlling": "조종 중 (%s) — 블록을 다시 클릭하거나 ESC로 해제",
+  "hud.powerdisplay.bare_hand_paused": "마우스 일시정지 (맨손일 때만 조작) — 블록 클릭 또는 ESC로 해제",
+  "hud.powerdisplay.click_to_release": "클릭하여 조종 상태 해제",
+
+  "powerdisplay.ponder.tag.web_displays": "파워 디스플레이",
+  "powerdisplay.ponder.tag.web_displays.description": "Power Grid의 현실적인 전압으로 작동하는 멀티블록 웹 디스플레이와 키보드/마우스 장치",
+
+  "powerdisplay.ponder.display_power_and_multiblock.header": "웹 디스플레이 확장 및 전력 공급",
+  "powerdisplay.ponder.display_power_and_multiblock.text_1": "디스플레이 블록을 여러 개 나란히 설치하면 자동으로 하나의 대형 화면으로 확장됩니다.",
+  "powerdisplay.ponder.display_power_and_multiblock.text_2": "디스플레이의 뒷면·윗면·옆면 등에 Power Grid의 Device Connector(장치 커넥터)를 부착하세요.",
+  "powerdisplay.ponder.display_power_and_multiblock.text_3": "Device Connector를 통해 현실적인 상용 전압(100V ~ 250V, 정격 220V)을 공급하세요.",
+  "powerdisplay.ponder.display_power_and_multiblock.text_4": "화면이 클수록 소비 전력이 비례하여 증가하며, 250V를 초과하면 과열되어 파손됩니다!",
+
+  "powerdisplay.ponder.display_resolution_and_hand.header": "해상도·볼륨 설정 및 절전 모드",
+  "powerdisplay.ponder.display_resolution_and_hand.text_1": "디스플레이를 Shift + 우클릭하면 해상도, URL, 모니터 볼륨, 마우스 감도를 조정할 수 있습니다.",
+  "powerdisplay.ponder.display_resolution_and_hand.text_2": "화면 직접 터치는 비활성화되어 있으며, 연결된 마우스/키보드 블록을 맨손으로 조종할 때만 클릭됩니다.",
+  "powerdisplay.ponder.display_resolution_and_hand.text_3": "소리는 거리에 따라 자연스럽게 작아지며, 반경 1청크(16블록) 이내에 플레이어가 없으면 자동으로 꺼집니다.",
+
+  "powerdisplay.ponder.display_peripherals.header": "키보드·마우스 동시 배치 및 자유 시점 조종",
+  "powerdisplay.ponder.display_peripherals.text_1": "키보드나 마우스를 디스플레이 앞에 설치하면 자동 연결되며, Shift+우클릭으로 직접 지정할 수도 있습니다.",
+  "powerdisplay.ponder.display_peripherals.text_2": "설치된 키보드에 마우스를 들고 우클릭하면 한 블록에 키보드와 마우스가 함께 배치됩니다!",
+  "powerdisplay.ponder.display_peripherals.text_3": "키보드 & 마우스를 우클릭하면 화면이 고정되지 않은 자유 시점 상태로 마우스와 키보드를 조종할 수 있습니다.",
+  "powerdisplay.ponder.display_peripherals.text_4": "시점을 돌려 키보드 & 마우스 블록을 다시 클릭(또는 ESC)하면 언제든 조종 상태가 해제됩니다."
+}

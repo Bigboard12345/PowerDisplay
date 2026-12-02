@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "body": "powerdisplay:block/peripheral_body",
+    "top": "powerdisplay:block/mouse_top",
+    "particle": "powerdisplay:block/peripheral_body"
+  },
+  "elements": [
+    {
+      "name": "mouse_base",
+      "from": [5.5, 0, 4.5],
+      "to": [10.5, 1.5, 11.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "east":  { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "west":  { "uv": [0, 0, 16, 6], "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#body" }
+      }
+    },
+    {
+      "name": "mouse_wheel",
+      "from": [7.5, 1.4, 8.2],
+      "to": [8.5, 2.0, 10.2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#body" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#body" }
+      }
+    }
+  ]
+}
